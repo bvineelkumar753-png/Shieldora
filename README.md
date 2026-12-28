@@ -1,5 +1,5 @@
 # Shieldora
-Flutter app that checks messages and URLs for scam warning signs, entirely on-device. By busareddyVineelKumarreddy.
+Flutter app that checks messages and URLs for scam warning signs, entirely on-device. By busareddyVineelKumarreddy and my brother b.vignesh Kumar reddy.
 
 🛡️ Shieldora
 
@@ -13,10 +13,10 @@ Shieldora is an independent project focused on scam awareness, suspicious-link c
 
 👨‍💻 Created by
 
-busareddyVineelKumarreddy
+busareddyVineelKumarreddy and b.vignesh kumar reddy
 
 - Project name: Shieldora
-- Developer: busareddyVineelKumarreddy
+- Developer: busareddyVineelKumarreddy and busareddyVigneshKumarreddy
 - Platform: Android
 - Distribution: GitHub Releases
 - License: MIT
@@ -102,7 +102,8 @@ See the "LICENSE" (LICENSE) file for the full license terms.
 
 💚 A message from the creator
 
-Shieldora is an independent project created by busareddyVineelKumarreddy with the goal of encouraging safer digital interactions.
+Shieldora is an independent project created by busareddyVineelKumarreddy
+busareddyvigneshkumarreddy with the goal of encouraging safer digital interactions.
 
 Thank you for visiting this project, trying Shieldora, and supporting its development.
 
